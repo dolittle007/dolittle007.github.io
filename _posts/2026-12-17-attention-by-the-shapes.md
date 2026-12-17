@@ -14,7 +14,7 @@ Attention diagrams can look like a subway map: coloured boxes, stacked layers an
 
 <!--more-->
 
-In this post we will walk through one attention layer using a single four-word sentence, **"The class was about"**, and two figures. Read both figures **from bottom to top**, the same way the data flows.
+In this post we will walk through one attention layer using a single four-word sentence, **"The class was about"**, and two figures from Stanford's CS329Z course. Read both figures **from bottom to top**, the same way the data flows.
 
 ## A picture to keep in mind: the meeting room
 
@@ -32,7 +32,7 @@ Attention is simply the meeting: every word compares its question with everyone'
 
 ![Figure 1: A single-head attention layer](/figures/2026-12-17-attention-by-the-shapes/figure1-single-head.jpg)
 
-_Figure 1: A single-head attention layer._
+_Figure 1: A single-head attention layer. Figure from Stanford CS329Z._
 
 | In the figure                          | What it is                                                               |
 | -------------------------------------- | ------------------------------------------------------------------------ |
@@ -160,7 +160,7 @@ _The_ has nobody before it, so its row is unchanged. _class_ spent a quarter of 
 
 ![Figure 2: A multi-head attention layer with three heads](/figures/2026-12-17-attention-by-the-shapes/figure2-multi-head.jpg)
 
-_Figure 2: A multi-head attention layer with three heads._
+_Figure 2: A multi-head attention layer with three heads. Figure from Stanford CS329Z._
 
 Compared with Figure 1, three things are new: the **stacked layers** (one per head), the **wide brown matrix** (the heads joined together), and the **long curved arrow** on the left (the residual connection).
 
@@ -266,6 +266,7 @@ Here is a surprise: with $$d_k = d / h$$, **adding more heads does not add param
 
 ## Further reading
 
+- [Stanford CS329Z](https://cs329z.stanford.edu/), the course both attention figures in this post come from.
 - Vaswani et al., [Attention Is All You Need](https://arxiv.org/abs/1706.03762) (2017), the original Transformer paper.
 - Jay Alammar, [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/), a classic visual walkthrough.
 - On this blog: [From Perceptron to Deep Learning]({% post_url 2018-01-16-From-Perceptron-to-Deep-Learning %}) for the neural network basics, and [Diffusion LLMs]({% post_url 2026-07-20-diffusion-llms %}) for a different way to generate text with Transformers.
