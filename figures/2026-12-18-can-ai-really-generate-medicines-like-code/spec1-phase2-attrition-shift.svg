@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="spec1-title spec1-desc">
+  <title id="spec1-title">The Phase II Leverage Point: Late-Stage Clinical Burden per Approved Drug</title>
+  <desc id="spec1-desc">Horizontal comparison bar chart showing that lifting Phase II clinical success from 29% to 40% reduces the number of Phase II drug candidates required per approved medicine from ~6.5 (6.53) to ~4.7 (4.74), cutting late-stage programs per approval by over 25% (-27.5%).</desc>
+  <style>
+    .bg { fill: #FAF7F2; stroke: #E2DBD0; stroke-width: 1.5; }
+    .kicker { font: 700 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #B4532A; letter-spacing: 0.1em; }
+    .title { font: 700 21px Georgia, "Times New Roman", serif; fill: #1F242D; }
+    .subtitle { font: 400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #4A5260; }
+    .row-label { font: 700 14.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #1F242D; }
+    .row-sub { font: 400 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #5A6270; }
+    .axis-label { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #697282; }
+    .bar-val { font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #1F242D; }
+    .seg-text-light { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #FFFFFF; }
+    .seg-text-dark { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #3B281E; }
+    .delta-text { font: 700 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #B4532A; }
+    .delta-sub { font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #7C3A1D; }
+    .footnote { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #68707E; }
+    .grid { stroke: #E5DFD5; stroke-width: 1; stroke-dasharray: 3 3; }
+    .axis { stroke: #C9C1B4; stroke-width: 1.25; }
+  </style>
+
+  <rect x="2" y="2" width="956" height="466" rx="12" class="bg"/>
+
+  <!-- Header -->
+  <text x="36" y="38" class="kicker">DATABEAUTY QUANTITATIVE CALLOUT 01 · CLINICAL STAGE-GATE FUNNEL</text>
+  <text x="36" y="66" class="title">The Phase II Leverage Point: Late-Stage Candidates Required per Approval</text>
+  <text x="36" y="88" class="subtitle">With Phase III (58%) and filing (91%) rates fixed, lifting Phase II survival from 29% to 40% cuts required Phase II entries by &gt;25%.</text>
+
+  <!-- Legend -->
+  <rect x="36" y="108" width="14" height="14" rx="3" fill="#23395B"/>
+  <text x="56" y="119" class="row-sub">1.0 Approved medicine</text>
+  <rect x="214" y="108" width="14" height="14" rx="3" fill="#D8B394"/>
+  <text x="234" y="119" class="row-sub">Late-stage attrited programs (29% baseline)</text>
+  <rect x="532" y="108" width="14" height="14" rx="3" fill="#E39A6E"/>
+  <text x="552" y="119" class="row-sub">Late-stage attrited programs (40% Phase II target)</text>
+
+  <!-- Plot Area: x=275 to x=870 (width=595 for 0..7.0 units => 85 px per candidate) -->
+  <g>
+    <line x1="275" y1="140" x2="275" y2="380" class="axis"/>
+    <line x1="360" y1="140" x2="360" y2="380" class="grid"/>
+    <line x1="445" y1="140" x2="445" y2="380" class="grid"/>
+    <line x1="530" y1="140" x2="530" y2="380" class="grid"/>
+    <line x1="615" y1="140" x2="615" y2="380" class="grid"/>
+    <line x1="700" y1="140" x2="700" y2="380" class="grid"/>
+    <line x1="785" y1="140" x2="785" y2="380" class="grid"/>
+    <line x1="870" y1="140" x2="870" y2="380" class="grid"/>
+
+    <line x1="275" y1="380" x2="885" y2="380" class="axis"/>
+
+    <text x="275" y="400" text-anchor="middle" class="axis-label">0</text>
+    <text x="360" y="400" text-anchor="middle" class="axis-label">1</text>
+    <text x="445" y="400" text-anchor="middle" class="axis-label">2</text>
+    <text x="530" y="400" text-anchor="middle" class="axis-label">3</text>
+    <text x="615" y="400" text-anchor="middle" class="axis-label">4</text>
+    <text x="700" y="400" text-anchor="middle" class="axis-label">5</text>
+    <text x="785" y="400" text-anchor="middle" class="axis-label">6</text>
+    <text x="870" y="400" text-anchor="middle" class="axis-label">7 candidates</text>
+  </g>
+
+  <!-- Row 1: Current Baseline (29% Phase II) -> 6.53 candidates = 555 px total -->
+  <text x="36" y="172" class="row-label">Current Clinical Baseline</text>
+  <text x="36" y="191" class="row-sub">Phase II transition: 29%</text>
+  <text x="36" y="208" class="row-sub">P(Approval | Phase II) = 15.3%</text>
+
+  <rect x="275" y="158" width="85" height="46" rx="4" fill="#23395B"/>
+  <rect x="360" y="158" width="470" height="46" rx="4" fill="#D8B394"/>
+  <rect x="356" y="158" width="8" height="46" fill="#D8B394"/>
+  <text x="317" y="186" text-anchor="middle" class="seg-text-light">1.0</text>
+  <text x="595" y="186" text-anchor="middle" class="seg-text-dark">~5.5 failed late-stage programs absorbed per approval</text>
+  <text x="840" y="187" class="bar-val">~6.5</text>
+
+  <!-- Row 2: AI-Selected Target (40% Phase II) -> 4.74 candidates = 403 px total -->
+  <text x="36" y="256" class="row-label">AI-Prioritized Scenario</text>
+  <text x="36" y="275" class="row-sub">Phase II transition: 40%</text>
+  <text x="36" y="292" class="row-sub">P(Approval | Phase II) = 21.1%</text>
+
+  <rect x="275" y="242" width="85" height="46" rx="4" fill="#23395B"/>
+  <rect x="360" y="242" width="318" height="46" rx="4" fill="#E39A6E"/>
+  <rect x="356" y="242" width="8" height="46" fill="#E39A6E"/>
+  <text x="317" y="270" text-anchor="middle" class="seg-text-light">1.0</text>
+  <text x="519" y="270" text-anchor="middle" class="seg-text-dark">~3.7 failed late-stage programs</text>
+  <text x="688" y="271" class="bar-val">~4.7</text>
+
+  <!-- Delta Callout Bracket cleanly positioned below Row 2 (x=678 to x=830, y=308) -->
+  <line x1="830" y1="206" x2="830" y2="314" stroke="#B4532A" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="678" y1="290" x2="678" y2="314" stroke="#B4532A" stroke-width="1.5"/>
+  <line x1="684" y1="308" x2="824" y2="308" stroke="#B4532A" stroke-width="2"/>
+  <polygon points="678,308 686,303 686,313" fill="#B4532A"/>
+  <polygon points="830,308 822,303 822,313" fill="#B4532A"/>
+
+  <rect x="618" y="322" width="272" height="44" rx="6" fill="#FFF4EC" stroke="#E0A889" stroke-width="1"/>
+  <text x="754" y="341" text-anchor="middle" class="delta-text">−1.8 Phase II entries (−27.5%)</text>
+  <text x="754" y="357" text-anchor="middle" class="delta-sub">&gt;25% fewer late-stage programs / approval</text>
+
+  <!-- Footnote -->
+  <text x="36" y="432" class="footnote">Math: 1 / (0.29 × 0.58 × 0.91) = 6.53 vs. 1 / (0.40 × 0.58 × 0.91) = 4.74 candidates entering Phase II per approved drug.</text>
+  <text x="36" y="450" class="footnote">Sources: Bankiya, Guariglia &amp; Tsylnitska, Dawn Capital (Dec 17, 2026); BIO, Informa Pharma Intelligence &amp; QLS Advisors (2021), 2011–2020.</text>
+</svg>
