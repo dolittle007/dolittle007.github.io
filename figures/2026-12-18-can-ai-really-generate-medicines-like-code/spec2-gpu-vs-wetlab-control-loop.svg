@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-labelledby="spec2-title spec2-desc">
+  <title id="spec2-title">Closed-Loop Latency Asymmetry: GPU Generation vs. Wet-Lab Ground Truth</title>
+  <desc id="spec2-desc">Clockwise closed-loop control diagram contrasting fast in silico generative protein design with internalized physical constraints (hours on GPUs) against capacity-constrained programmable wet-lab validation and proprietary pharma clinical feedback (days to months in living systems).</desc>
+  <style>
+    .bg { fill: #FAF7F2; stroke: #E2DBD0; stroke-width: 1.5; }
+    .kicker { font: 700 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #23395B; letter-spacing: 0.1em; }
+    .title { font: 700 21px Georgia, "Times New Roman", serif; fill: #1F242D; }
+    .subtitle { font: 400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #4A5260; }
+    .zone-in-silico { fill: #EEF3F8; stroke: #B8C7DA; stroke-width: 1.5; }
+    .zone-wet-lab { fill: #FBF0E8; stroke: #DFB59B; stroke-width: 1.5; }
+    .zone-hdr-blue { font: 700 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #1E3A5F; letter-spacing: 0.05em; }
+    .zone-hdr-amber { font: 700 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #9C411C; letter-spacing: 0.05em; }
+    .card-blue { fill: #FFFFFF; stroke: #355986; stroke-width: 1.5; }
+    .card-amber { fill: #FFFFFF; stroke: #B4532A; stroke-width: 1.5; }
+    .card-dark { fill: #35221B; stroke: #241610; stroke-width: 1.5; }
+    .node-title { font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #1F242D; }
+    .node-title-light { font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #FFFFFF; }
+    .node-body { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #4C5564; }
+    .node-body-light { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #EBD8CC; }
+    .badge-blue { fill: #23395B; }
+    .badge-amber { fill: #B4532A; }
+    .badge-text { font: 700 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #FFFFFF; }
+    .edge-label { font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #1F242D; }
+    .edge-sub { font: 500 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #5C6473; }
+    .center-eq { font: 700 12.5px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #9C411C; }
+    .footnote { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #68707E; }
+  </style>
+
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#23395B"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B4532A"/>
+    </marker>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="476" rx="12" class="bg"/>
+
+  <!-- Header -->
+  <text x="36" y="38" class="kicker">DATABEAUTY ARCHITECTURAL CALLOUT 02 · CLOSED-LOOP SYSTEM LATENCY</text>
+  <text x="36" y="66" class="title">Why Wet Labs Function as Compute: The Ground-Truth Control Loop</text>
+  <text x="36" y="88" class="subtitle">Unlike prompt-wrapped LLMs, biological models internalize physical controls and remain throughput-gated by experimental assay latency.</text>
+
+  <!-- Left Hemisphere: In Silico (Fast Clock) -->
+  <rect x="36" y="112" width="368" height="304" rx="10" class="zone-in-silico"/>
+  <text x="54" y="136" class="zone-hdr-blue">IN SILICO DOMAIN · GPU CLOCK</text>
+  <rect x="306" y="121" width="80" height="22" rx="11" class="badge-blue"/>
+  <text x="346" y="136" text-anchor="middle" class="badge-text">~HOURS</text>
+
+  <!-- Node 1 (Top-Left): Internalized Generative Model & Triage -->
+  <rect x="54" y="152" width="332" height="108" rx="8" class="card-blue"/>
+  <text x="68" y="175" class="node-title">1. Constrained Generative Design</text>
+  <text x="68" y="195" class="node-body">• Controls baked directly into model weights</text>
+  <text x="68" y="213" class="node-body">• Steers binding, solubility &amp; low immunogenicity</text>
+  <text x="68" y="231" class="node-body">• Generates &amp; ranks 10³–10⁴ designs (no wrapper)</text>
+  <text x="68" y="249" class="edge-sub">e.g., Boltz, Chai, Latent Labs, Cradle, Profluent</text>
+
+  <!-- Node 4 (Bottom-Left): Model Weight Update & Active Planning -->
+  <rect x="54" y="290" width="332" height="108" rx="8" class="card-blue"/>
+  <text x="68" y="313" class="node-title">4. Weight Update &amp; Active Planning</text>
+  <text x="68" y="333" class="node-body">• Assay &amp; clinical outcomes retrain parameters</text>
+  <text x="68" y="351" class="node-body">• Multi-omic tissue models score efficacy priors</text>
+  <text x="68" y="369" class="node-body">• Agents plan highest-information Round t + 1</text>
+  <text x="68" y="387" class="edge-sub">e.g., Atlas Bio, Meta-Flux, Bioptimus, Owkin</text>
+
+  <!-- Upward Clockwise Arrow inside Left Hemisphere (Node 4 -> Node 1) -->
+  <line x1="220" y1="290" x2="220" y2="264" stroke="#23395B" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+
+  <!-- Right Hemisphere: Wet Lab & Pharma Ground Truth (Slow Clock) -->
+  <rect x="556" y="112" width="368" height="304" rx="10" class="zone-wet-lab"/>
+  <text x="574" y="136" class="zone-hdr-amber">WET-LAB &amp; CLINICAL DOMAIN</text>
+  <rect x="810" y="121" width="96" height="22" rx="11" class="badge-amber"/>
+  <text x="858" y="136" text-anchor="middle" class="badge-text">DAYS–MONTHS</text>
+
+  <!-- Node 2 (Top-Right): Programmable Wet Lab Infrastructure -->
+  <rect x="574" y="152" width="332" height="108" rx="8" class="card-amber"/>
+  <text x="588" y="175" class="node-title">2. Programmable Wet-Lab Compute</text>
+  <text x="588" y="195" class="node-body">• API-driven automated labs return data in days</text>
+  <text x="588" y="213" class="node-body">• Replaces legacy CROs (months + static PDFs)</text>
+  <text x="588" y="231" class="node-body">• Capacity-constrained; bought via forward commits</text>
+  <text x="588" y="249" class="edge-sub">e.g., Substrate Bio, Adaptyv, Lila Sciences, Medra</text>
+
+  <!-- Downward Clockwise Arrow inside Right Hemisphere (Node 2 -> Node 3) -->
+  <line x1="740" y1="260" x2="740" y2="286" stroke="#B4532A" stroke-width="2.4" marker-end="url(#arrow-amber)"/>
+
+  <!-- Node 3 (Bottom-Right): Ground-Truth Readout & Non-Fungible Pharma Feedback -->
+  <rect x="574" y="290" width="332" height="108" rx="8" class="card-dark"/>
+  <text x="588" y="313" class="node-title-light">3. Experimental &amp; Pharma Ground Truth</text>
+  <text x="588" y="333" class="node-body-light">• Living cell &amp; tissue assays remain noisy</text>
+  <text x="588" y="351" class="node-body-light">• Bought CRO data is ultimately fungible</text>
+  <text x="588" y="369" class="node-body-light">• Live pharma preclinical/clinical failure data</text>
+  <text x="588" y="387" class="node-body-light">  provides the non-fungible learning moat</text>
+
+  <!-- Top Clockwise Horizontal Bridge: Node 1 -> Node 2 -->
+  <line x1="386" y1="206" x2="568" y2="206" stroke="#23395B" stroke-width="2.6" marker-end="url(#arrow-blue)"/>
+  <rect x="418" y="148" width="124" height="44" rx="6" fill="#FFFFFF" stroke="#B8C7DA" stroke-width="1"/>
+  <text x="480" y="167" text-anchor="middle" class="edge-label">API Dispatch</text>
+  <text x="480" y="183" text-anchor="middle" class="edge-sub">Candidate specs</text>
+
+  <!-- Bottom Clockwise Horizontal Return Bridge: Node 3 -> Node 4 -->
+  <line x1="574" y1="344" x2="392" y2="344" stroke="#B4532A" stroke-width="2.6" marker-end="url(#arrow-amber)"/>
+  <rect x="418" y="356" width="124" height="44" rx="6" fill="#FFF4EC" stroke="#E0A889" stroke-width="1"/>
+  <text x="480" y="375" text-anchor="middle" class="edge-label">Ground Truth</text>
+  <text x="480" y="391" text-anchor="middle" class="edge-sub">Empirical readout</text>
+
+  <!-- Center Loop Badge -->
+  <rect x="424" y="252" width="112" height="44" rx="22" fill="#FFF4EC" stroke="#DFB59B" stroke-width="1.2"/>
+  <text x="480" y="271" text-anchor="middle" class="edge-label">Closed Loop</text>
+  <text x="480" y="286" text-anchor="middle" class="edge-sub">Round t → t + 1</text>
+
+  <!-- Bottleneck Equation Banner -->
+  <rect x="262" y="423" width="436" height="24" rx="5" fill="#FFF4EC" stroke="#E0A889" stroke-width="1"/>
+  <text x="480" y="439" text-anchor="middle" class="center-eq">T_cycle = T_GPU (hrs) + T_WetLab (days–mos) ≈ T_WetLab</text>
+
+  <!-- Footnote -->
+  <text x="36" y="466" class="footnote">Source: Synthesized from Bankiya, Guariglia &amp; Tsylnitska, Dawn Capital, "The future of AI is biology" (Dec 17, 2026); Corso (Boltz) &amp; ElSayed (Substrate Bio).</text>
+</svg>
